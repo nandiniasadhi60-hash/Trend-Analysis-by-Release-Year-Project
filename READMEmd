@@ -1,0 +1,143 @@
+# Netflix Data Cleaning and Data Analysis Project
+
+## Project Overview
+
+The Netflix Data Cleaning and Data Analysis Project focuses on analyzing Netflix movies and TV shows using Python. The main objective is to clean the Netflix dataset, explore content distribution, analyze country-wise availability, and identify yearly release trends. This project uses Polars for data processing and Matplotlib for data visualization. It helps understand Netflix content patterns and discover useful insights through data analysis.
+
+## Project Objectives
+
+- Clean the original Netflix dataset.
+- Remove duplicate records.
+- Handle missing values.
+- Analyze Movies and TV Shows distribution.
+- Perform country-wise Netflix content analysis.
+- Analyze content release trends by year.
+- Create charts and visualizations.
+- Identify useful business insights.
+
+## Technologies Used
+
+- Python
+- Polars
+- Matplotlib
+- VS Code
+- CSV Dataset
+
+## Project Folder Structure
+
+```text
+NetflixDataCleaning/
+│
+├── dataset/
+│   ├── netflix_titles.csv
+│   └── netflix_cleaned.csv
+│
+├── outputs/
+│   ├── content_type_chart.png
+│   ├── country_chart.png
+│   └── yearly_trend_chart.png
+│
+├── clean_data.py
+├── content_analysis.py
+├── country_analysis.py
+├── trend_analysis.py
+│
+├── requirements.txt
+└── README.md
+```
+
+## Project Tasks
+
+### Task 1: Netflix Data Cleaning and Preparation
+
+- Load the original Netflix dataset.
+- Remove duplicate records.
+- Handle missing values.
+- Clean text columns.
+- Save the cleaned dataset.
+
+### Task 2: Content Type Analysis Dashboard
+
+- Analyze Movies and TV Shows.
+- Calculate total content types.
+- Compare content percentages.
+- Create a bar chart.
+
+### Task 3: Country-Wise Netflix Content Analysis
+
+- Analyze Netflix content by country.
+- Identify top content-producing countries.
+- Calculate country-wise content distribution.
+- Create a country-wise visualization.
+
+### Task 4: Trend Analysis by Release Year
+
+- Organize content by release year.
+- Calculate yearly content releases.
+- Identify growth and decline trends.
+- Create a yearly trend chart.
+- Interpret business insights.
+
+## Installation
+
+### Step 1: Install Python
+
+Download Python from:
+
+https://www.python.org/downloads/
+
+### Step 2: Install Required Libraries
+
+Open the VS Code terminal and run:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## How to Run the Project
+
+### Step 1: Run Data Cleaning
+
+```bash
+python clean_data.py
+```
+
+### Step 2: Run Content Type Analysis
+
+```bash
+python content_analysis.py
+```
+
+### Step 3: Run Country-Wise Analysis
+
+```bash
+python country_analysis.py
+```
+
+### Step 4: Run Trend Analysis
+
+```bash
+python trend_analysis.py
+```
+
+## Output Files
+
+The project generates the following output files:
+
+- `netflix_cleaned.csv` – Cleaned Netflix dataset.
+- `content_type_chart.png` – Movies vs TV Shows visualization.
+- `country_chart.png` – Country-wise content visualization.
+- `yearly_trend_chart.png` – Release year trend visualization.
+
+## Expected Results
+
+This project provides insights into Netflix content distribution, country-wise availability, and yearly release trends. It helps understand changes in Netflix's content library through data analysis and visualization.
+
+## Conclusion
+
+The Netflix Data Cleaning and Data Analysis Project provides practical experience in data cleaning, data processing, exploratory data analysis, and data visualization using Python, Polars, and Matplotlib. It helps identify meaningful patterns and trends in Netflix movies and TV shows.
+
+## Author
+Nandini Asadhi
+
+Developed as a Data Analysis Project.
